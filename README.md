@@ -5,24 +5,18 @@
 
 <br />
 
-<a href="https://github.com/Trushiii">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=A78BFA¢er=true&vCenter=true&width=640&lines=tharushi@qa-lab:~%24+whoami;QA+%26+Automation+Engineer;Playwright+%7C+Postman+%7C+MCP" alt="Typing SVG" />
-</a>
+<a href="https://github.com/Trushiii"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=A78BFA¢er=true&vCenter=true&width=640&lines=Hi+I'm+Tharushi;QA+%26+Automation+Engineer;Playwright+Postman+%26+MCP" alt="Typing SVG" /></a>
 
 <p>
   <strong>Computing Undergraduate @ USJ</strong> · <em>Information Systems Honours</em><br />
   <sub>Turning brittle flows into deterministic test suites & AI-assisted QA workflows</sub>
 </p>
 
-<a href="https://linkedin.com/in/tharushi-gandarawaththa-2144122a9">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://medium.com/@tharugandarawaththa">
-  <img src="https://img.shields.io/badge/Medium-Read_Notes-18181B?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-</a>
-<a href="https://github.com/Trushiii">
-  <img src="https://img.shields.io/badge/GitHub-Trushiii-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+<p>
+  <a href="https://linkedin.com/in/tharushi-gandarawaththa-2144122a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> 
+  <a href="https://medium.com/@tharugandarawaththa"><img src="https://img.shields.io/badge/Medium-Read_Notes-18181B?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a> 
+  <a href="https://github.com/Trushiii"><img src="https://img.shields.io/badge/GitHub-Trushiii-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
 </div>
 

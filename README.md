@@ -1,76 +1,148 @@
-<!-- Header Banner -->
-<p align="center">
-  <img src="https://github.com/hackwithdev/pixelartgifs/blob/main/gifs/coding-room.gif?raw=true" width="100%" alt="Pixel Art Coding Room" />
-</p>
+# Hi 👋, I'm Tharushi Gandarawaththa
 
-<!-- Stylized Name -->
-<h1 align="center">
-  <a href="https://github.com/Trushiii">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=%F0%9F%91%8B+Hi%2C+I'm+Tharushi;QA+%26+Automation+Engineer" alt="Typing SVG" />
-  </a>
-</h1>
+\<h3 align="center">   Information Systems Undergraduate | QA & Test Automation Enthusiast \</h3>
 
-<!-- Short Bio / Status -->
-<p align="center">
-  <em>Computing Undergraduate at the University of Sri Jayewardenepura | Playwright, Postman & MCP Enthusiast</em>
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/tharushi-gandarawaththa-2144122a9">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://medium.com/@tharugandarawaththa">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-</p>
+\<p align="center">   \<a href="[https://github.com/Trushiii](https://github.com/Trushiii)">     \<img src="[https://komarev.com/ghpvc/?username=Trushiii&label=Profile%20Views&color=8B5CF6&style=flat](https://komarev.com/ghpvc/?username=Trushiii\&label=Profile%20Views\&color=8B5CF6\&style=flat)" alt="Profile Views" />   \</a> \</p>
 
 ---
 
-### 👩‍💻 About Me
-- 🎓 Studying **Bachelor of Computing Honours in Information Systems**.
-- 🔭 Currently building automated test frameworks with **Playwright**, **Postman**, and **AI Agents (Playwright MCP)**.
-- 🌱 Exploring **Requirements Engineering** and **QA best practices**.
-- 💬 Ask me about **Quality Assurance, Test Automation, or Software Testing**.
-- ⚡ Fun fact: I love finding bugs before they reach production.
+## 👩‍💻 About Me
+
+- 🎓 Bachelor of Computing Honours in Information Systems Undergraduate at the **University of Sri Jayewardenepura**.
+- 🔍 Passionate about **Software Quality Assurance, Test Automation, and Software Testing**.
+- 🔭 Exploring automated testing using **Playwright, Postman, and Playwright MCP**.
+- ⚙️ Interested in **Requirements Engineering, API Testing, Test Case Design, and Defect Management**.
+- 🤖 Exploring AI-powered testing and intelligent automation.
+- 🌱 Continuously improving my skills in software testing and quality engineering.
+- 💡 Believe that great software is not just built. It is tested, validated, and continuously improved.
 
 ---
 
-### 🛠️ Tech Stack & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-</p>
+## 🧑‍💻 Technologies & Tools
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,html,css,mysql,git,github,vscode,docker,postman,selenium](https://skillicons.dev/icons?i=java,python,js,html,css,mysql,git,github,vscode,docker,postman,selenium)" />
+\</p>
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <a href="https://github.com/Trushiii">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Trushiii&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/Trushiii">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trushiii&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  </a>
-</p>
+## 💻 Programming Languages & Databases
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" width="50" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="50" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" width="50" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" width="50" />
+\</p>
 
 ---
 
-### 🔥 Streak Stats
-<p align="center">
-  <a href="https://github.com/Trushiii">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Trushiii&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  </a>
-</p>
+## 🧪 Quality Assurance & Test Automation
+
+\<p>   \<img src="[https://img.shields.io/badge/PLAYWRIGHT-0F172A?style=for-the-badge&logo=playwright&logoColor=2EAD33](https://img.shields.io/badge/PLAYWRIGHT-0F172A?style=for-the-badge\&logo=playwright\&logoColor=2EAD33)" />   \<img src="[https://img.shields.io/badge/POSTMAN-0F172A?style=for-the-badge&logo=postman&logoColor=FF6C37](https://img.shields.io/badge/POSTMAN-0F172A?style=for-the-badge\&logo=postman\&logoColor=FF6C37)" />   \<img src="[https://img.shields.io/badge/SELENIUM-0F172A?style=for-the-badge&logo=selenium&logoColor=43B02A](https://img.shields.io/badge/SELENIUM-0F172A?style=for-the-badge\&logo=selenium\&logoColor=43B02A)" />   \<img src="[https://img.shields.io/badge/APPIUM-0F172A?style=for-the-badge&logo=appium&logoColor=white](https://img.shields.io/badge/APPIUM-0F172A?style=for-the-badge\&logo=appium\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PLAYWRIGHT_MCP-0F172A?style=for-the-badge&logo=playwright&logoColor=2EAD33](https://img.shields.io/badge/PLAYWRIGHT_MCP-0F172A?style=for-the-badge\&logo=playwright\&logoColor=2EAD33)" /> \</p>
+
+**Areas of Interest:**
+
+- Functional & Regression Testing
+- API Testing
+- UI Automation Testing
+- Mobile Application Testing
+- Test Case Design & Execution
+- Bug Reporting & Defect Tracking
+- User Acceptance Testing (UAT)
+- Requirements Analysis
 
 ---
 
-<p align="center">
-  <i>Thank you for visiting my profile! Feel free to reach out if you want to collaborate on QA projects or just chat about testing.</i>
-</p>
+## ⚙️ Development & DevOps Tools
+
+\<p>   \<img src="[https://img.shields.io/badge/GIT-0F172A?style=for-the-badge&logo=git&logoColor=F05032](https://img.shields.io/badge/GIT-0F172A?style=for-the-badge\&logo=git\&logoColor=F05032)" />   \<img src="[https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/DOCKER-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED](https://img.shields.io/badge/DOCKER-0F172A?style=for-the-badge\&logo=docker\&logoColor=2496ED)" />   \<img src="[https://img.shields.io/badge/GITHUB_ACTIONS-0F172A?style=for-the-badge&logo=githubactions&logoColor=2088FF](https://img.shields.io/badge/GITHUB_ACTIONS-0F172A?style=for-the-badge\&logo=githubactions\&logoColor=2088FF)" />   \<img src="[https://img.shields.io/badge/JIRA-0F172A?style=for-the-badge&logo=jira&logoColor=0052CC](https://img.shields.io/badge/JIRA-0F172A?style=for-the-badge\&logo=jira\&logoColor=0052CC)" />   \<img src="[https://img.shields.io/badge/VS_CODE-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC](https://img.shields.io/badge/VS_CODE-0F172A?style=for-the-badge\&logo=visualstudiocode\&logoColor=007ACC)" /> \</p>
+
+---
+
+## 📋 Requirements Engineering & Analysis
+
+- Requirements Elicitation and Analysis
+- Functional & Non-Functional Requirements
+- User Stories and Acceptance Criteria
+- Use Case Modelling
+- Process Modelling
+- Software Documentation
+
+---
+
+## 🤖 AI & Intelligent Systems
+
+- AI-powered Test Automation
+- Playwright MCP
+- Machine Learning Fundamentals
+- AI-based Software Applications
+- Intelligent Automation
+
+---
+
+## 📌 Featured Projects
+
+### 🔹 LearnXia Android Application | QA Testing
+
+Comprehensive Quality Assurance testing of an Android learning application, including test planning, functional testing, defect identification, and release readiness evaluation.
+
+**Tools:** Appium, Python, Android Studio, ADB
+**Focus Areas:** Mobile Testing, Functional Testing, Test Case Design, Defect Reporting
+
+### 🔹 Automated Web Testing with Playwright
+
+Exploring browser automation and end-to-end testing to validate web application functionality and user workflows.
+
+**Tools:** Playwright, JavaScript, Playwright MCP
+**Focus Areas:** E2E Testing, UI Automation, Browser Automation
+
+### 🔹 API Testing with Postman
+
+Practising API validation by designing and executing requests, checking responses, and validating application endpoints.
+
+**Tools:** Postman, REST APIs, JSON
+**Focus Areas:** API Testing, Response Validation, HTTP Methods
+
+### 🔹 Breast Cancer Clinical Guidance & Care Navigation Model
+
+Undergraduate research project focused on developing an ontology-based clinical decision support model for early breast cancer detection and referral support in Sri Lanka.
+
+**Technologies:** Protégé, OWL, RDF, Apache Jena, SPARQL
+**Focus Areas:** Ontology Engineering, Knowledge Representation, Clinical Decision Support
+
+---
+
+## 📊 GitHub Stats
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Trushiii&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Trushiii\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="Tharushi's GitHub Stats" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Trushiii&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Trushiii\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Trushiii&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Trushiii\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+
+---
+
+## 📈 Contribution Activity
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Trushiii&theme=tokyo-night](https://github-readme-activity-graph.vercel.app/graph?username=Trushiii\&theme=tokyo-night)" alt="GitHub Contribution Graph" /> \</p>
+
+---
+
+## 🌱 Current Focus
+
+\<p>   🧪 Test Automation \&nbsp; | \&nbsp;   🔍 Software Quality Assurance \&nbsp; | \&nbsp;   🤖 AI-powered Testing \&nbsp; | \&nbsp;   🔗 API Testing \&nbsp; | \&nbsp;   📋 Requirements Engineering \</p>
+
+---
+
+## 📫 Connect With Me
+
+\<p align="left">   \<a href="[https://github.com/Trushiii](https://github.com/Trushiii)">     \<img src="[https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>
+
+&#x20; \<a href="[https://linkedin.com/in/tharushi-gandarawaththa-2144122a9](https://linkedin.com/in/tharushi-gandarawaththa-2144122a9)">     \<img src="[https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" />   \</a>
+
+&#x20; \<a href="[https://medium.com/@tharugandarawaththa](https://medium.com/@tharugandarawaththa)">     \<img src="[https://img.shields.io/badge/MEDIUM-0F172A?style=for-the-badge&logo=medium&logoColor=white](https://img.shields.io/badge/MEDIUM-0F172A?style=for-the-badge\&logo=medium\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">   ⭐ Always learning, testing, automating, and building better software. \</p>

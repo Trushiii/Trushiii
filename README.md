@@ -1,25 +1,15 @@
 <div align="center">
 
-<!-- Header -->
-<img src="https://github.com/hackwithdev/pixelartgifs/blob/main/gifs/coding-room.gif?raw=true" width="100%" alt="Pixel Art Coding Room" />
-
-<br />
-
-<a href="https://github.com/Trushiii"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=A78BFA¢er=true&vCenter=true&width=640&lines=Hi+I'm+Tharushi;QA+%26+Automation+Engineer;Playwright+Postman+%26+MCP" alt="Typing SVG" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:7C3AED,100:A78BFA&height=170§ion=header&text=Tharushi%20Gandarawaththa&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=QA%20%26%20Automation%20Engineer%20%7C%20Playwright%20%C2%B7%20Postman%20%C2%B7%20MCP&descAlignY=62&descSize=16" width="100%" alt="Header Banner" />
 
 <p>
   <strong>Computing Undergraduate @ USJ</strong> · <em>Information Systems Honours</em><br />
   <sub>Turning brittle flows into deterministic test suites & AI-assisted QA workflows</sub>
 </p>
 
-<p>
-  <a href="https://linkedin.com/in/tharushi-gandarawaththa-2144122a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> 
-  <a href="https://medium.com/@tharugandarawaththa"><img src="https://img.shields.io/badge/Medium-Read_Notes-18181B?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a> 
-  <a href="https://github.com/Trushiii"><img src="https://img.shields.io/badge/GitHub-Trushiii-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+<a href="https://linkedin.com/in/tharushi-gandarawaththa-2144122a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a><a href="https://medium.com/@tharugandarawaththa"><img src="https://img.shields.io/badge/Medium-Read_Notes-18181B?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a><a href="https://github.com/Trushiii"><img src="https://img.shields.io/badge/GitHub-Trushiii-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
-
 ---
 
 <table>

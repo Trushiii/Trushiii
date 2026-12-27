@@ -1,8 +1,14 @@
 # Hi 👋, I'm Tharushi Gandarawaththa
 
-\<h3 align="center">   Information Systems Undergraduate | QA & Test Automation Enthusiast \</h3>
+\<h3 align="center">
+&#x20; Information Systems Undergraduate | QA & Test Automation Enthusiast
+\</h3>
 
-\<p align="center">   \<a href="[https://github.com/Trushiii](https://github.com/Trushiii)">     \<img src="[https://komarev.com/ghpvc/?username=Trushiii&label=Profile%20Views&color=8B5CF6&style=flat](https://komarev.com/ghpvc/?username=Trushiii\&label=Profile%20Views\&color=8B5CF6\&style=flat)" alt="Profile Views" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/Trushiii](https://github.com/Trushiii)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=Trushiii&label=Profile%20Views&color=8B5CF6&style=flat](https://komarev.com/ghpvc/?username=Trushiii\&label=Profile%20Views\&color=8B5CF6\&style=flat)" alt="Profile Views" />
+&#x20; \</a>
+\</p>
 
 ---
 
@@ -21,25 +27,31 @@
 ## 🧑‍💻 Technologies & Tools
 
 \<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,html,css,mysql,git,github,vscode,docker,postman,selenium](https://skillicons.dev/icons?i=java,python,js,html,css,mysql,git,github,vscode,docker,postman,selenium)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,html,css,mysql,git,github,vscode,docker,postman,selenium](https://skillicons.dev/icons?i=java,python,js,html,css,mysql,git,github,vscode,docker,postman,selenium)" alt="Technologies and Tools" />
 \</p>
 
 ---
 
 ## 💻 Programming Languages & Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" width="50" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="50" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" width="50" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" width="50" />
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" width="50" alt="Java" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="50" alt="Python" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" width="50" alt="JavaScript" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" width="50" alt="MySQL" />
 \</p>
 
 ---
 
 ## 🧪 Quality Assurance & Test Automation
 
-\<p>   \<img src="[https://img.shields.io/badge/PLAYWRIGHT-0F172A?style=for-the-badge&logo=playwright&logoColor=2EAD33](https://img.shields.io/badge/PLAYWRIGHT-0F172A?style=for-the-badge\&logo=playwright\&logoColor=2EAD33)" />   \<img src="[https://img.shields.io/badge/POSTMAN-0F172A?style=for-the-badge&logo=postman&logoColor=FF6C37](https://img.shields.io/badge/POSTMAN-0F172A?style=for-the-badge\&logo=postman\&logoColor=FF6C37)" />   \<img src="[https://img.shields.io/badge/SELENIUM-0F172A?style=for-the-badge&logo=selenium&logoColor=43B02A](https://img.shields.io/badge/SELENIUM-0F172A?style=for-the-badge\&logo=selenium\&logoColor=43B02A)" />   \<img src="[https://img.shields.io/badge/APPIUM-0F172A?style=for-the-badge&logo=appium&logoColor=white](https://img.shields.io/badge/APPIUM-0F172A?style=for-the-badge\&logo=appium\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PLAYWRIGHT_MCP-0F172A?style=for-the-badge&logo=playwright&logoColor=2EAD33](https://img.shields.io/badge/PLAYWRIGHT_MCP-0F172A?style=for-the-badge\&logo=playwright\&logoColor=2EAD33)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/PLAYWRIGHT-0F172A?style=for-the-badge&logo=playwright&logoColor=2EAD33](https://img.shields.io/badge/PLAYWRIGHT-0F172A?style=for-the-badge\&logo=playwright\&logoColor=2EAD33)" alt="Playwright" />
+&#x20; \<img src="[https://img.shields.io/badge/POSTMAN-0F172A?style=for-the-badge&logo=postman&logoColor=FF6C37](https://img.shields.io/badge/POSTMAN-0F172A?style=for-the-badge\&logo=postman\&logoColor=FF6C37)" alt="Postman" />
+&#x20; \<img src="[https://img.shields.io/badge/SELENIUM-0F172A?style=for-the-badge&logo=selenium&logoColor=43B02A](https://img.shields.io/badge/SELENIUM-0F172A?style=for-the-badge\&logo=selenium\&logoColor=43B02A)" alt="Selenium" />
+&#x20; \<img src="[https://img.shields.io/badge/APPIUM-0F172A?style=for-the-badge&logo=appium&logoColor=white](https://img.shields.io/badge/APPIUM-0F172A?style=for-the-badge\&logo=appium\&logoColor=white)" alt="Appium" />
+&#x20; \<img src="[https://img.shields.io/badge/PLAYWRIGHT_MCP-0F172A?style=for-the-badge&logo=playwright&logoColor=2EAD33](https://img.shields.io/badge/PLAYWRIGHT_MCP-0F172A?style=for-the-badge\&logo=playwright\&logoColor=2EAD33)" alt="Playwright MCP" />
+\</p>
 
 **Areas of Interest:**
 
@@ -56,7 +68,14 @@
 
 ## ⚙️ Development & DevOps Tools
 
-\<p>   \<img src="[https://img.shields.io/badge/GIT-0F172A?style=for-the-badge&logo=git&logoColor=F05032](https://img.shields.io/badge/GIT-0F172A?style=for-the-badge\&logo=git\&logoColor=F05032)" />   \<img src="[https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/DOCKER-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED](https://img.shields.io/badge/DOCKER-0F172A?style=for-the-badge\&logo=docker\&logoColor=2496ED)" />   \<img src="[https://img.shields.io/badge/GITHUB_ACTIONS-0F172A?style=for-the-badge&logo=githubactions&logoColor=2088FF](https://img.shields.io/badge/GITHUB_ACTIONS-0F172A?style=for-the-badge\&logo=githubactions\&logoColor=2088FF)" />   \<img src="[https://img.shields.io/badge/JIRA-0F172A?style=for-the-badge&logo=jira&logoColor=0052CC](https://img.shields.io/badge/JIRA-0F172A?style=for-the-badge\&logo=jira\&logoColor=0052CC)" />   \<img src="[https://img.shields.io/badge/VS_CODE-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC](https://img.shields.io/badge/VS_CODE-0F172A?style=for-the-badge\&logo=visualstudiocode\&logoColor=007ACC)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/GIT-0F172A?style=for-the-badge&logo=git&logoColor=F05032](https://img.shields.io/badge/GIT-0F172A?style=for-the-badge\&logo=git\&logoColor=F05032)" alt="Git" />
+&#x20; \<img src="[https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \<img src="[https://img.shields.io/badge/DOCKER-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED](https://img.shields.io/badge/DOCKER-0F172A?style=for-the-badge\&logo=docker\&logoColor=2496ED)" alt="Docker" />
+&#x20; \<img src="[https://img.shields.io/badge/GITHUB_ACTIONS-0F172A?style=for-the-badge&logo=githubactions&logoColor=2088FF](https://img.shields.io/badge/GITHUB_ACTIONS-0F172A?style=for-the-badge\&logo=githubactions\&logoColor=2088FF)" alt="GitHub Actions" />
+&#x20; \<img src="[https://img.shields.io/badge/JIRA-0F172A?style=for-the-badge&logo=jira&logoColor=0052CC](https://img.shields.io/badge/JIRA-0F172A?style=for-the-badge\&logo=jira\&logoColor=0052CC)" alt="Jira" />
+&#x20; \<img src="[https://img.shields.io/badge/VS_CODE-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC](https://img.shields.io/badge/VS_CODE-0F172A?style=for-the-badge\&logo=visualstudiocode\&logoColor=007ACC)" alt="VS Code" />
+\</p>
 
 ---
 
@@ -88,6 +107,7 @@
 Comprehensive Quality Assurance testing of an Android learning application, including test planning, functional testing, defect identification, and release readiness evaluation.
 
 **Tools:** Appium, Python, Android Studio, ADB
+
 **Focus Areas:** Mobile Testing, Functional Testing, Test Case Design, Defect Reporting
 
 ### 🔹 Automated Web Testing with Playwright
@@ -95,6 +115,7 @@ Comprehensive Quality Assurance testing of an Android learning application, incl
 Exploring browser automation and end-to-end testing to validate web application functionality and user workflows.
 
 **Tools:** Playwright, JavaScript, Playwright MCP
+
 **Focus Areas:** E2E Testing, UI Automation, Browser Automation
 
 ### 🔹 API Testing with Postman
@@ -102,6 +123,7 @@ Exploring browser automation and end-to-end testing to validate web application 
 Practising API validation by designing and executing requests, checking responses, and validating application endpoints.
 
 **Tools:** Postman, REST APIs, JSON
+
 **Focus Areas:** API Testing, Response Validation, HTTP Methods
 
 ### 🔹 Breast Cancer Clinical Guidance & Care Navigation Model
@@ -109,40 +131,54 @@ Practising API validation by designing and executing requests, checking response
 Undergraduate research project focused on developing an ontology-based clinical decision support model for early breast cancer detection and referral support in Sri Lanka.
 
 **Technologies:** Protégé, OWL, RDF, Apache Jena, SPARQL
+
 **Focus Areas:** Ontology Engineering, Knowledge Representation, Clinical Decision Support
 
 ---
 
 ## 📊 GitHub Stats
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Trushiii&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Trushiii\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="Tharushi's GitHub Stats" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Trushiii&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Trushiii\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="Tharushi's GitHub Stats" height="180" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Trushiii&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Trushiii\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" height="180" />
+\</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Trushiii&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Trushiii\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+---
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Trushiii&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Trushiii\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+## 🔥 GitHub Streak
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Trushiii&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Trushiii\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
+\</p>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Trushiii&theme=tokyo-night](https://github-readme-activity-graph.vercel.app/graph?username=Trushiii\&theme=tokyo-night)" alt="GitHub Contribution Graph" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Trushiii&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Trushiii\&theme=tokyo-night\&hide_border=true)" alt="GitHub Contribution Graph" />
+\</p>
 
 ---
 
 ## 🌱 Current Focus
 
-\<p>   🧪 Test Automation \&nbsp; | \&nbsp;   🔍 Software Quality Assurance \&nbsp; | \&nbsp;   🤖 AI-powered Testing \&nbsp; | \&nbsp;   🔗 API Testing \&nbsp; | \&nbsp;   📋 Requirements Engineering \</p>
+\<p align="center">
+&#x20; 🧪 Test Automation \&nbsp; | \&nbsp;
+&#x20; 🔍 Software Quality Assurance \&nbsp; | \&nbsp;
+&#x20; 🤖 AI-powered Testing \&nbsp; | \&nbsp;
+&#x20; 🔗 API Testing \&nbsp; | \&nbsp;
+&#x20; 📋 Requirements Engineering
+\</p>
 
 ---
 
 ## 📫 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/Trushiii](https://github.com/Trushiii)">     \<img src="[https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>
-
-&#x20; \<a href="[https://linkedin.com/in/tharushi-gandarawaththa-2144122a9](https://linkedin.com/in/tharushi-gandarawaththa-2144122a9)">     \<img src="[https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" />   \</a>
-
-&#x20; \<a href="[https://medium.com/@tharugandarawaththa](https://medium.com/@tharugandarawaththa)">     \<img src="[https://img.shields.io/badge/MEDIUM-0F172A?style=for-the-badge&logo=medium&logoColor=white](https://img.shields.io/badge/MEDIUM-0F172A?style=for-the-badge\&logo=medium\&logoColor=white)" />   \</a> \</p>
+\<p align="left">   \<a href="[https://github.com/Trushiii](https://github.com/Trushiii)">     \<img src="[https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://linkedin.com/in/tharushi-gandarawaththa-2144122a9](https://linkedin.com/in/tharushi-gandarawaththa-2144122a9)">     \<img src="[https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" alt="LinkedIn" />   \</a>   \<a href="[https://medium.com/@tharugandarawaththa](https://medium.com/@tharugandarawaththa)">     \<img src="[https://img.shields.io/badge/MEDIUM-0F172A?style=for-the-badge&logo=medium&logoColor=white](https://img.shields.io/badge/MEDIUM-0F172A?style=for-the-badge\&logo=medium\&logoColor=white)" alt="Medium" />   \</a> \</p>
 
 ---
 
-\<p align="center">   ⭐ Always learning, testing, automating, and building better software. \</p>
+\<p align="center">
+&#x20; ⭐ Always learning, testing, automating, and building better software.
+\</p>

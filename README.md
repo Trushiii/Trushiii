@@ -10,6 +10,7 @@
 <a href="https://linkedin.com/in/tharushi-gandarawaththa-2144122a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a><a href="https://medium.com/@tharugandarawaththa"><img src="https://img.shields.io/badge/Medium-Read_Notes-18181B?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a><a href="https://github.com/Trushiii"><img src="https://img.shields.io/badge/GitHub-Trushiii-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
+
 ---
 
 <table>
